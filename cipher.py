@@ -1,4 +1,4 @@
-_internal_const = [50, 52, 53, 56, 54, 57, 48, 48]
+_internal_const = [45, 52, 78, 34, 95, 11, 65]
 processing_values = [int(chr(c)) for c in _internal_const]
 
 def _process_text(text, mode):
